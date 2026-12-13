@@ -1,6 +1,6 @@
 {
  "schule": "62. Oberschule \"Friedrich Schiller\" Dresden",
- "aktualisiert": "2026-12-12T00:32+01:00",
+ "aktualisiert": "2026-12-14T00:49+01:00",
  "ntfy_server": "https://ntfy.sh",
  "topic_prefix": "os62-b7eb68",
  "vapid_public": "BC0Wo4TvhNW7x8HcJRoQwBw9-7erEWw057Q39ql4OXCJ3VwncN34Le9my6Jw0UJZIGS2SG1BKVnLXVcJG9OgADM",
@@ -10,7 +10,7 @@
    "titel": "Montag, 14. Dezember 2026",
    "datum": "2026-12-14",
    "woche": "B-Woche",
-   "erstellt": "11.12.2026",
+   "erstellt": "13.12.2026",
    "abwesend": [
     {
      "k": "Bur",
@@ -19,13 +19,20 @@
     {
      "k": "Die",
      "std": ""
+    },
+    {
+     "k": "Hof",
+     "std": ""
+    },
+    {
+     "k": "Zim",
+     "std": ""
     }
    ],
    "geaendert": [
     "Fis",
     "Fra",
     "Hei",
-    "Hof",
     "Keh",
     "Küh",
     "Kun",
@@ -33,8 +40,7 @@
     "Pie",
     "Rei",
     "Ric",
-    "Ste",
-    "Zim"
+    "Ste"
    ],
    "aufsichten": [
     {
@@ -50,6 +56,12 @@
      "fuer": "Hof"
     },
     {
+     "zeit": "09:55",
+     "ort": "Bibo",
+     "wer": "entfällt",
+     "fuer": "Zim"
+    },
+    {
      "zeit": "11:50",
      "ort": "1./2.E(A)",
      "wer": "Fra",
@@ -58,7 +70,7 @@
     {
      "zeit": "11:50",
      "ort": "1.E(N)",
-     "wer": "Hof",
+     "wer": "Kun",
      "fuer": "Pie"
     },
     {
@@ -80,12 +92,6 @@
      "fuer": "Bur"
     },
     {
-     "zeit": "12:10",
-     "ort": "Ke",
-     "wer": "Zim",
-     "fuer": "Keh"
-    },
-    {
      "zeit": "13:15",
      "ort": "1./2.E(A)",
      "wer": "Nad",
@@ -94,7 +100,7 @@
     {
      "zeit": "13:15",
      "ort": "1.E(N)",
-     "wer": "Fis",
+     "wer": "entfällt",
      "fuer": "Bur"
     },
     {
@@ -102,6 +108,12 @@
      "ort": "EG(N)",
      "wer": "Küh",
      "fuer": "Ste"
+    },
+    {
+     "zeit": "14:05",
+     "ort": "1.E(N)",
+     "wer": "entfällt",
+     "fuer": "Fis"
     },
     {
      "zeit": "14:05",
@@ -119,9 +131,27 @@
     },
     {
      "klasse": "5b",
+     "std": "2",
+     "text": "--- DE Zim fällt aus",
+     "roh": "5b 2 --- DE Zim fällt aus"
+    },
+    {
+     "klasse": "5b",
+     "std": "3",
+     "text": "DE Nad 1.103 für DE Zim, Aufgaben Hr.Zimmermann",
+     "roh": "5b 3 DE Nad 1.103 für DE Zim, Aufgaben Hr.Zimmermann"
+    },
+    {
+     "klasse": "5b",
      "std": "6",
      "text": "--- FÖ Ste fällt aus",
      "roh": "5b 6 --- FÖ Ste fällt aus"
+    },
+    {
+     "klasse": "5c",
+     "std": "4-5",
+     "text": "MA Keh 1.201 für MA Hof, Aufgaben Fr.Hofmann",
+     "roh": "5c 4-5 MA Keh 1.201 für MA Hof, Aufgaben Fr.Hofmann"
     },
     {
      "klasse": "7a",
@@ -136,10 +166,16 @@
      "roh": "7b 2-3 INF Kun 3.012 für INF Die"
     },
     {
+     "klasse": "7b",
+     "std": "4-5",
+     "text": "DE Ric 1.105 für DE Zim, Aufgaben Hr.Zimmermann",
+     "roh": "7b 4-5 DE Ric 1.105 für DE Zim, Aufgaben Hr.Zimmermann"
+    },
+    {
      "klasse": "7c",
      "std": "4-5",
-     "text": "INF Keh 3.012 für INF Die, Aufgaben Hr.Diecke",
-     "roh": "7c 4-5 INF Keh 3.012 für INF Die, Aufgaben Hr.Diecke"
+     "text": "INF (Die) 3.012, 3.110 selbst. (v)",
+     "roh": "7c 4-5 INF (Die) 3.012, 3.110 selbst. (v)"
     },
     {
      "klasse": "8c",
@@ -149,9 +185,15 @@
     },
     {
      "klasse": "9b",
-     "std": "6",
-     "text": "ETH Fis 3.105 statt Mo (30.11.) St.7; GEO Ric verlegt nach Mo (21.12.) St.7",
-     "roh": "9b 6 ETH Fis 3.105 statt Mo (30.11.) St.7; GEO Ric verlegt nach Mo (21.12.) St.7"
+     "std": "2-3",
+     "text": "MA (Hof) 1.002 selbst. (a), mit Hr.Hinkel",
+     "roh": "9b 2-3 MA (Hof) 1.002 selbst. (a), mit Hr.Hinkel"
+    },
+    {
+     "klasse": "9b",
+     "std": "7",
+     "text": "GEO Ric 1.104 statt Mo (21.12.) St.6; ETH Fis verlegt nach Mo (21.12.) St.6",
+     "roh": "9b 7 GEO Ric 1.104 statt Mo (21.12.) St.6; ETH Fis verlegt nach Mo (21.12.) St.6"
     },
     {
      "klasse": "10c",
@@ -169,8 +211,8 @@
    "hinweise": [],
    "abwesende_klassen": [],
    "pdf": "pdf/plan-2026-12-14.pdf",
-   "quelle": "https://cms.sachsen.schule/fileadmin/_special/benutzer/1799/vertretungsplan/Vertretungsplan_Sch%C3%BCler2026-12-14.pdf",
-   "sha": "68ad8f7e921c",
+   "quelle": "https://cms.sachsen.schule/fileadmin/_special/benutzer/1799/vertretungsplan/Vertretungsplan_Sch%C3%BCler2026-12-14b.pdf",
+   "sha": "cd99b660de71",
    "lehrer": {
     "Bur": [
      {
@@ -186,7 +228,7 @@
      {
       "art": "aufsicht_frei",
       "handeln": false,
-      "text": "Deine Aufsicht 13:15 Uhr (1.E(N)) übernimmt Fis"
+      "text": "Deine Aufsicht 13:15 Uhr (1.E(N)) entfällt"
      },
      {
       "art": "faellt_aus",
@@ -234,28 +276,20 @@
       "art": "vertreten",
       "handeln": false,
       "label": "Deine Stunde wird vertreten",
-      "text": "7c, 4-5. Std.: INF Keh 3.012 für INF Die, Aufgaben Hr.Diecke"
-     }
-    ],
-    "Diecke": [
-     {
-      "art": "aufgaben",
-      "handeln": true,
-      "label": "Aufgaben bereitstellen",
-      "text": "7c, 4-5. Std.: INF Keh 3.012 für INF Die, Aufgaben Hr.Diecke"
+      "text": "7c, 4-5. Std.: INF (Die) 3.012, 3.110 selbst. (v)"
      }
     ],
     "Fis": [
      {
-      "art": "aufsicht",
-      "handeln": true,
-      "text": "13:15 Uhr Aufsicht 1.E(N) (für Bur)"
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 14:05 Uhr (1.E(N)) entfällt"
      },
      {
       "art": "unterricht",
       "handeln": true,
       "label": "Geänderter Unterricht",
-      "text": "9b, 6. Std.: ETH Fis 3.105 statt Mo (30.11.) St.7; GEO Ric verlegt nach Mo (21.12.) St.7"
+      "text": "9b, 7. Std.: GEO Ric 1.104 statt Mo (21.12.) St.6; ETH Fis verlegt nach Mo (21.12.) St.6"
      }
     ],
     "Fra": [
@@ -277,6 +311,12 @@
       "art": "erwaehnt",
       "handeln": true,
       "label": "Du bist erwähnt",
+      "text": "9b, 2-3. Std.: MA (Hof) 1.002 selbst. (a), mit Hr.Hinkel"
+     },
+     {
+      "art": "erwaehnt",
+      "handeln": true,
+      "label": "Du bist erwähnt",
       "text": "10c, 4. Std.: MA (Bur) 1.004 selbst. (v), PV mit Hr.Hinkel"
      },
      {
@@ -288,22 +328,30 @@
     ],
     "Hof": [
      {
+      "art": "abwesend",
+      "handeln": false,
+      "text": "Du bist als abwesend eingetragen"
+     },
+     {
       "art": "aufsicht_frei",
       "handeln": false,
       "text": "Deine Aufsicht 09:55 Uhr (1./2.E(A)) übernimmt Ric"
      },
      {
-      "art": "aufsicht",
-      "handeln": true,
-      "text": "11:50 Uhr Aufsicht 1.E(N) (für Pie)"
+      "art": "vertreten",
+      "handeln": false,
+      "label": "Deine Stunde wird vertreten",
+      "text": "5c, 4-5. Std.: MA Keh 1.201 für MA Hof, Aufgaben Fr.Hofmann"
+     },
+     {
+      "art": "vertreten",
+      "handeln": false,
+      "label": "Deine Stunde wird vertreten",
+      "text": "9b, 2-3. Std.: MA (Hof) 1.002 selbst. (a), mit Hr.Hinkel"
      }
     ],
+    "Hofman": [],
     "Keh": [
-     {
-      "art": "aufsicht_frei",
-      "handeln": false,
-      "text": "Deine Aufsicht 12:10 Uhr (Ke) übernimmt Zim"
-     },
      {
       "art": "aufsicht_frei",
       "handeln": false,
@@ -313,10 +361,15 @@
       "art": "unterricht",
       "handeln": true,
       "label": "Geänderter Unterricht",
-      "text": "7c, 4-5. Std.: INF Keh 3.012 für INF Die, Aufgaben Hr.Diecke"
+      "text": "5c, 4-5. Std.: MA Keh 1.201 für MA Hof, Aufgaben Fr.Hofmann"
      }
     ],
     "Kun": [
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "11:50 Uhr Aufsicht 1.E(N) (für Pie)"
+     },
      {
       "art": "unterricht",
       "handeln": true,
@@ -355,13 +408,19 @@
       "art": "aufsicht",
       "handeln": true,
       "text": "13:15 Uhr Aufsicht 1./2.E(A) (für Ric)"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "5b, 3. Std.: DE Nad 1.103 für DE Zim, Aufgaben Hr.Zimmermann"
      }
     ],
     "Pie": [
      {
       "art": "aufsicht_frei",
       "handeln": false,
-      "text": "Deine Aufsicht 11:50 Uhr (1.E(N)) übernimmt Hof"
+      "text": "Deine Aufsicht 11:50 Uhr (1.E(N)) übernimmt Kun"
      },
      {
       "art": "aufsicht",
@@ -398,6 +457,12 @@
       "text": "Deine Aufsicht 13:15 Uhr (1./2.E(A)) übernimmt Nad"
      },
      {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "7b, 4-5. Std.: DE Ric 1.105 für DE Zim, Aufgaben Hr.Zimmermann"
+     },
+     {
       "art": "faellt_aus",
       "handeln": false,
       "label": "Deine Stunde entfällt",
@@ -407,7 +472,7 @@
       "art": "unterricht",
       "handeln": true,
       "label": "Geänderter Unterricht",
-      "text": "9b, 6. Std.: ETH Fis 3.105 statt Mo (30.11.) St.7; GEO Ric verlegt nach Mo (21.12.) St.7"
+      "text": "9b, 7. Std.: GEO Ric 1.104 statt Mo (21.12.) St.6; ETH Fis verlegt nach Mo (21.12.) St.6"
      }
     ],
     "Ste": [
@@ -425,16 +490,40 @@
     ],
     "Zim": [
      {
+      "art": "abwesend",
+      "handeln": false,
+      "text": "Du bist als abwesend eingetragen"
+     },
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 09:55 Uhr (Bibo) entfällt"
+     },
+     {
       "art": "aufsicht_frei",
       "handeln": false,
       "text": "Deine Aufsicht 12:10 Uhr (1./2.E(A)) übernimmt Hei"
      },
      {
-      "art": "aufsicht",
-      "handeln": true,
-      "text": "12:10 Uhr Aufsicht Ke (für Keh)"
+      "art": "faellt_aus",
+      "handeln": false,
+      "label": "Deine Stunde entfällt",
+      "text": "5b, 2. Std.: --- DE Zim fällt aus"
+     },
+     {
+      "art": "vertreten",
+      "handeln": false,
+      "label": "Deine Stunde wird vertreten",
+      "text": "5b, 3. Std.: DE Nad 1.103 für DE Zim, Aufgaben Hr.Zimmermann"
+     },
+     {
+      "art": "vertreten",
+      "handeln": false,
+      "label": "Deine Stunde wird vertreten",
+      "text": "7b, 4-5. Std.: DE Ric 1.105 für DE Zim, Aufgaben Hr.Zimmermann"
      }
-    ]
+    ],
+    "Zimmer": []
    },
    "klassen": {
     "5b": [
@@ -448,7 +537,27 @@
       "art": "stunde",
       "handeln": true,
       "label": "Entfällt",
+      "text": "2. Std.: DE Zim fällt aus"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Vertretung",
+      "text": "3. Std.: DE Nad 1.103 für DE Zim, Aufgaben Hr.Zimmermann"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Entfällt",
       "text": "6. Std.: FÖ Ste fällt aus"
+     }
+    ],
+    "5c": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Vertretung",
+      "text": "4.–5. Std.: MA Keh 1.201 für MA Hof, Aufgaben Fr.Hofmann"
      }
     ],
     "7a": [
@@ -465,14 +574,20 @@
       "handeln": true,
       "label": "Vertretung",
       "text": "2.–3. Std.: INF Kun 3.012 für INF Die"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Vertretung",
+      "text": "4.–5. Std.: DE Ric 1.105 für DE Zim, Aufgaben Hr.Zimmermann"
      }
     ],
     "7c": [
      {
       "art": "stunde",
       "handeln": true,
-      "label": "Vertretung",
-      "text": "4.–5. Std.: INF Keh 3.012 für INF Die, Aufgaben Hr.Diecke"
+      "label": "Selbstständig",
+      "text": "4.–5. Std.: INF (Die) 3.012, 3.110 selbst. (v)"
      }
     ],
     "8c": [
@@ -487,8 +602,14 @@
      {
       "art": "stunde",
       "handeln": true,
+      "label": "Selbstständig",
+      "text": "2.–3. Std.: MA (Hof) 1.002 selbst. (a), mit Hr.Hinkel"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
       "label": "Änderung",
-      "text": "6. Std.: ETH Fis 3.105 statt Mo (30.11.) St.7; GEO Ric verlegt nach Mo (21.12.) St.7"
+      "text": "7. Std.: GEO Ric 1.104 statt Mo (21.12.) St.6; ETH Fis verlegt nach Mo (21.12.) St.6"
      }
     ],
     "10c": [
