@@ -1,6 +1,6 @@
 {
  "schule": "62. Oberschule \"Friedrich Schiller\" Dresden",
- "aktualisiert": "2026-12-18T00:38+01:00",
+ "aktualisiert": "2026-12-18T13:48+01:00",
  "ntfy_server": "https://ntfy.sh",
  "topic_prefix": "os62-b7eb68",
  "vapid_public": "BC0Wo4TvhNW7x8HcJRoQwBw9-7erEWw057Q39ql4OXCJ3VwncN34Le9my6Jw0UJZIGS2SG1BKVnLXVcJG9OgADM",
@@ -1312,6 +1312,1197 @@
       "handeln": true,
       "label": "Selbstständig",
       "text": "2.–3. Std.: DE (Amm) 3.110 selbst. (v), Aufgaben Fr.Amm"
+     }
+    ]
+   }
+  },
+  {
+   "titel": "Montag, 21. Dezember 2026",
+   "datum": "2026-12-21",
+   "woche": "A-Woche",
+   "erstellt": "18.12.2026",
+   "abwesend": [
+    {
+     "k": "Hei",
+     "std": ""
+    },
+    {
+     "k": "Les",
+     "std": ""
+    },
+    {
+     "k": "MülB",
+     "std": ""
+    },
+    {
+     "k": "Ric",
+     "std": ""
+    }
+   ],
+   "geaendert": [
+    "Bur",
+    "Die",
+    "Ebe",
+    "Fis",
+    "Fra",
+    "Hin",
+    "Hof",
+    "Keh",
+    "Küh",
+    "Kun",
+    "Nad",
+    "Pie",
+    "Rei",
+    "Ric",
+    "Run",
+    "Schm",
+    "Schr",
+    "Sei",
+    "Ste",
+    "Suk",
+    "Zim"
+   ],
+   "aufsichten": [
+    {
+     "zeit": "07:15",
+     "ort": "1./2.E(A)",
+     "wer": "Küh",
+     "fuer": "Ric"
+    },
+    {
+     "zeit": "09:55",
+     "ort": "1./2.E(A)",
+     "wer": "Sei",
+     "fuer": "Hof"
+    },
+    {
+     "zeit": "09:55",
+     "ort": "1.E(N)",
+     "wer": "entfällt",
+     "fuer": "Sei"
+    },
+    {
+     "zeit": "09:55",
+     "ort": "Hof 2",
+     "wer": "Hof",
+     "fuer": "Hei"
+    },
+    {
+     "zeit": "09:55",
+     "ort": "Ke",
+     "wer": "Bur",
+     "fuer": "Ebe"
+    },
+    {
+     "zeit": "11:50",
+     "ort": "1./2.E(A)",
+     "wer": "Pie",
+     "fuer": "Ric"
+    },
+    {
+     "zeit": "11:50",
+     "ort": "1.E(N)",
+     "wer": "entfällt",
+     "fuer": "Pie"
+    },
+    {
+     "zeit": "11:50",
+     "ort": "EG(N)",
+     "wer": "Fra",
+     "fuer": "Die"
+    },
+    {
+     "zeit": "12:10",
+     "ort": "1./2.E(A)",
+     "wer": "Bur",
+     "fuer": "Zim"
+    },
+    {
+     "zeit": "12:10",
+     "ort": "1.E(N)",
+     "wer": "entfällt",
+     "fuer": "Bur"
+    },
+    {
+     "zeit": "12:10",
+     "ort": "Hof 2",
+     "wer": "Zim",
+     "fuer": "Les"
+    },
+    {
+     "zeit": "12:10",
+     "ort": "Ke",
+     "wer": "Ebe",
+     "fuer": "Keh"
+    },
+    {
+     "zeit": "13:15",
+     "ort": "1./2.E(A)",
+     "wer": "Kun",
+     "fuer": "Ric"
+    },
+    {
+     "zeit": "13:15",
+     "ort": "E+EG(A)",
+     "wer": "Suk",
+     "fuer": "Les"
+    },
+    {
+     "zeit": "13:15",
+     "ort": "EG(N)",
+     "wer": "Pie",
+     "fuer": "Ste"
+    },
+    {
+     "zeit": "14:05",
+     "ort": "1./2.E(A)",
+     "wer": "Schr",
+     "fuer": "Nad"
+    },
+    {
+     "zeit": "14:05",
+     "ort": "E+EG(A)",
+     "wer": "Suk",
+     "fuer": "Les"
+    },
+    {
+     "zeit": "14:05",
+     "ort": "EG(N)",
+     "wer": "Pie",
+     "fuer": "Küh"
+    },
+    {
+     "zeit": "14:05",
+     "ort": "Ke",
+     "wer": "Rei",
+     "fuer": "Keh"
+    },
+    {
+     "zeit": "14:55",
+     "ort": "Ke",
+     "wer": "Rei",
+     "fuer": "Keh"
+    }
+   ],
+   "zeilen": [
+    {
+     "klasse": "5a",
+     "std": "4",
+     "text": "SPO Ste TH Ergometerrudern",
+     "roh": "5a 4 SPO Ste TH Ergometerrudern"
+    },
+    {
+     "klasse": "5a",
+     "std": "5",
+     "text": "MA Schm 3.106 für SPO Ste",
+     "roh": "5a 5 MA Schm 3.106 für SPO Ste"
+    },
+    {
+     "klasse": "5b",
+     "std": "1",
+     "text": "SPO Die TH Ergometerrudern",
+     "roh": "5b 1 SPO Die TH Ergometerrudern"
+    },
+    {
+     "klasse": "5b",
+     "std": "6-7",
+     "text": "--- MU Hei fällt aus",
+     "roh": "5b 6-7 --- MU Hei fällt aus"
+    },
+    {
+     "klasse": "5b",
+     "std": "6",
+     "text": "--- FÖ Ste fällt aus",
+     "roh": "5b 6 --- FÖ Ste fällt aus"
+    },
+    {
+     "klasse": "5c",
+     "std": "2",
+     "text": "MA Hof 1.201 verlegt von St.4; SPO Ste fällt aus",
+     "roh": "5c 2 MA Hof 1.201 verlegt von St.4; SPO Ste fällt aus"
+    },
+    {
+     "klasse": "5c",
+     "std": "3",
+     "text": "SPO Ste TH Ergometerrudern",
+     "roh": "5c 3 SPO Ste TH Ergometerrudern"
+    },
+    {
+     "klasse": "5c",
+     "std": "4",
+     "text": "MA Hin 1.001 MA Hof verlegt nach St.2",
+     "roh": "5c 4 MA Hin 1.001 MA Hof verlegt nach St.2"
+    },
+    {
+     "klasse": "5c",
+     "std": "5",
+     "text": "--- MA Hof fällt aus",
+     "roh": "5c 5 --- MA Hof fällt aus"
+    },
+    {
+     "klasse": "6a",
+     "std": "2",
+     "text": "SPO Ste TH für GE Schr, Ergometerrudern",
+     "roh": "6a 2 SPO Ste TH für GE Schr, Ergometerrudern"
+    },
+    {
+     "klasse": "6a",
+     "std": "4-5",
+     "text": "EN Küh 1.004 statt Do (07.01.) St.6-7; BIO Les fällt aus",
+     "roh": "6a 4-5 EN Küh 1.004 statt Do (07.01.) St.6-7; BIO Les fällt aus"
+    },
+    {
+     "klasse": "6b",
+     "std": "5",
+     "text": "SPO Ste TH für PH Schm, Ergometerrudern",
+     "roh": "6b 5 SPO Ste TH für PH Schm, Ergometerrudern"
+    },
+    {
+     "klasse": "6c",
+     "std": "2-3",
+     "text": "--- GE Ric fällt aus",
+     "roh": "6c 2-3 --- GE Ric fällt aus"
+    },
+    {
+     "klasse": "6c",
+     "std": "4-5",
+     "text": "GEO Keh 1.007 für MU Hei",
+     "roh": "6c 4-5 GEO Keh 1.007 für MU Hei"
+    },
+    {
+     "klasse": "6c",
+     "std": "6",
+     "text": "SPO Ste TH für MA Ebe, Ergometerrudern in TH",
+     "roh": "6c 6 SPO Ste TH für MA Ebe, Ergometerrudern in TH"
+    },
+    {
+     "klasse": "7a",
+     "std": "2-3",
+     "text": "INF Kun 3.012 für INF Die",
+     "roh": "7a 2-3 INF Kun 3.012 für INF Die"
+    },
+    {
+     "klasse": "7a",
+     "std": "4",
+     "text": "WTH (Hin) 1.K05 selbst. (v), mit Hr.Reißig",
+     "roh": "7a 4 WTH (Hin) 1.K05 selbst. (v), mit Hr.Reißig"
+    },
+    {
+     "klasse": "7b",
+     "std": "2-3",
+     "text": "--- MU Hei fällt aus",
+     "roh": "7b 2-3 --- MU Hei fällt aus"
+    },
+    {
+     "klasse": "7b",
+     "std": "7",
+     "text": "--- BIO Les fällt aus",
+     "roh": "7b 7 --- BIO Les fällt aus"
+    },
+    {
+     "klasse": "7c",
+     "std": "4-5",
+     "text": "DE Nad 3.104 verlegt von St.6-7; GE Ric fällt aus",
+     "roh": "7c 4-5 DE Nad 3.104 verlegt von St.6-7; GE Ric fällt aus"
+    },
+    {
+     "klasse": "7c",
+     "std": "6-7",
+     "text": "--- DE Nad verlegt nach St.4-5",
+     "roh": "7c 6-7 --- DE Nad verlegt nach St.4-5"
+    },
+    {
+     "klasse": "8a,8b",
+     "std": "6",
+     "text": "SPO:m Run 1.002 Vorher Lernsax Material Judo bearbeiten",
+     "roh": "8a,8b 6 SPO:m Run 1.002 Vorher Lernsax Material Judo bearbeiten"
+    },
+    {
+     "klasse": "8a,8b",
+     "std": "7",
+     "text": "--- SPO:m Run fällt aus",
+     "roh": "8a,8b 7 --- SPO:m Run fällt aus"
+    },
+    {
+     "klasse": "8c",
+     "std": "1",
+     "text": "--- GE Ric gehalten am Fr (11.12.) St.5",
+     "roh": "8c 1 --- GE Ric gehalten am Fr (11.12.) St.5"
+    },
+    {
+     "klasse": "8c",
+     "std": "2-3",
+     "text": "--- DE Fis gehalten am Fr (18.12.) St.4-5",
+     "roh": "8c 2-3 --- DE Fis gehalten am Fr (18.12.) St.4-5"
+    },
+    {
+     "klasse": "8c",
+     "std": "4-5",
+     "text": "INF (Die) 3.012 selbst. (v), mit Hr.Franck",
+     "roh": "8c 4-5 INF (Die) 3.012 selbst. (v), mit Hr.Franck"
+    },
+    {
+     "klasse": "9b",
+     "std": "2-3",
+     "text": "DE Nad 3.105 verlegt von St.4-5; GK Hof verlegt nach St.4-5",
+     "roh": "9b 2-3 DE Nad 3.105 verlegt von St.4-5; GK Hof verlegt nach St.4-5"
+    },
+    {
+     "klasse": "9b",
+     "std": "4-5",
+     "text": "GK Hof 1.201 verlegt von St.2-3; DE Nad verlegt nach St.2-3",
+     "roh": "9b 4-5 GK Hof 1.201 verlegt von St.2-3; DE Nad verlegt nach St.2-3"
+    },
+    {
+     "klasse": "9b",
+     "std": "6",
+     "text": "ETH Fis 3.105 statt Mo (14.12.) St.7; GEO Ric gehalten am Mo (14.12.) St.7",
+     "roh": "9b 6 ETH Fis 3.105 statt Mo (14.12.) St.7; GEO Ric gehalten am Mo (14.12.) St.7"
+    },
+    {
+     "klasse": "9c",
+     "std": "2",
+     "text": "GK Schr 1.002 für CH Les",
+     "roh": "9c 2 GK Schr 1.002 für CH Les"
+    },
+    {
+     "klasse": "9c",
+     "std": "3",
+     "text": "GK Hof 1.002 für CH Les",
+     "roh": "9c 3 GK Hof 1.002 für CH Les"
+    },
+    {
+     "klasse": "9c",
+     "std": "6",
+     "text": "--- BIO Les fällt aus",
+     "roh": "9c 6 --- BIO Les fällt aus"
+    },
+    {
+     "klasse": "10a,10c",
+     "std": "8-9",
+     "text": "--- SPO:m Run fällt aus VKA 2-3 DAZ (Kun) 1.101 selbst. (v)",
+     "roh": "10a,10c 8-9 --- SPO:m Run fällt aus VKA 2-3 DAZ (Kun) 1.101 selbst. (v)"
+    }
+   ],
+   "hinweise": [
+    "Schulausscheid Ergometerrudern Stufe 5 und 6 siehe Klassenvertretung!"
+   ],
+   "abwesende_klassen": [],
+   "pdf": "pdf/plan-2026-12-21.pdf",
+   "quelle": "https://cms.sachsen.schule/fileadmin/_special/benutzer/1799/vertretungsplan/Vertretungsplan_Sch%C3%BCler2026-12-21.pdf",
+   "sha": "155fa3b98b31",
+   "lehrer": {
+    "Bur": [
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "09:55 Uhr Aufsicht Ke (für Ebe)"
+     },
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "12:10 Uhr Aufsicht 1./2.E(A) (für Zim)"
+     },
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 12:10 Uhr (1.E(N)) entfällt"
+     }
+    ],
+    "Die": [
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 11:50 Uhr (EG(N)) übernimmt Fra"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "5b, 1. Std.: SPO Die TH Ergometerrudern"
+     },
+     {
+      "art": "vertreten",
+      "handeln": false,
+      "label": "Deine Stunde wird vertreten",
+      "text": "7a, 2-3. Std.: INF Kun 3.012 für INF Die"
+     },
+     {
+      "art": "vertreten",
+      "handeln": false,
+      "label": "Deine Stunde wird vertreten",
+      "text": "8c, 4-5. Std.: INF (Die) 3.012 selbst. (v), mit Hr.Franck"
+     }
+    ],
+    "Ebe": [
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 09:55 Uhr (Ke) übernimmt Bur"
+     },
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "12:10 Uhr Aufsicht Ke (für Keh)"
+     },
+     {
+      "art": "vertreten",
+      "handeln": false,
+      "label": "Deine Stunde wird vertreten",
+      "text": "6c, 6. Std.: SPO Ste TH für MA Ebe, Ergometerrudern in TH"
+     }
+    ],
+    "Fis": [
+     {
+      "art": "faellt_aus",
+      "handeln": false,
+      "label": "Deine Stunde entfällt",
+      "text": "8c, 2-3. Std.: --- DE Fis gehalten am Fr (18.12.) St.4-5"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "9b, 6. Std.: ETH Fis 3.105 statt Mo (14.12.) St.7; GEO Ric gehalten am Mo (14.12.) St.7"
+     }
+    ],
+    "Fra": [
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "11:50 Uhr Aufsicht EG(N) (für Die)"
+     }
+    ],
+    "Franck": [
+     {
+      "art": "erwaehnt",
+      "handeln": true,
+      "label": "Du bist erwähnt",
+      "text": "8c, 4-5. Std.: INF (Die) 3.012 selbst. (v), mit Hr.Franck"
+     }
+    ],
+    "Hei": [
+     {
+      "art": "abwesend",
+      "handeln": false,
+      "text": "Du bist als abwesend eingetragen"
+     },
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 09:55 Uhr (Hof 2) übernimmt Hof"
+     },
+     {
+      "art": "faellt_aus",
+      "handeln": false,
+      "label": "Deine Stunde entfällt",
+      "text": "5b, 6-7. Std.: --- MU Hei fällt aus"
+     },
+     {
+      "art": "vertreten",
+      "handeln": false,
+      "label": "Deine Stunde wird vertreten",
+      "text": "6c, 4-5. Std.: GEO Keh 1.007 für MU Hei"
+     },
+     {
+      "art": "faellt_aus",
+      "handeln": false,
+      "label": "Deine Stunde entfällt",
+      "text": "7b, 2-3. Std.: --- MU Hei fällt aus"
+     }
+    ],
+    "Hin": [
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "5c, 4. Std.: MA Hin 1.001 MA Hof verlegt nach St.2"
+     },
+     {
+      "art": "vertreten",
+      "handeln": false,
+      "label": "Deine Stunde wird vertreten",
+      "text": "7a, 4. Std.: WTH (Hin) 1.K05 selbst. (v), mit Hr.Reißig"
+     }
+    ],
+    "Hof": [
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 09:55 Uhr (1./2.E(A)) übernimmt Sei"
+     },
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "09:55 Uhr Aufsicht Hof 2 (für Hei)"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "5c, 2. Std.: MA Hof 1.201 verlegt von St.4; SPO Ste fällt aus"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "5c, 4. Std.: MA Hin 1.001 MA Hof verlegt nach St.2"
+     },
+     {
+      "art": "faellt_aus",
+      "handeln": false,
+      "label": "Deine Stunde entfällt",
+      "text": "5c, 5. Std.: --- MA Hof fällt aus"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "9b, 2-3. Std.: DE Nad 3.105 verlegt von St.4-5; GK Hof verlegt nach St.4-5"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "9b, 4-5. Std.: GK Hof 1.201 verlegt von St.2-3; DE Nad verlegt nach St.2-3"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "9c, 3. Std.: GK Hof 1.002 für CH Les"
+     }
+    ],
+    "Keh": [
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 12:10 Uhr (Ke) übernimmt Ebe"
+     },
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 14:05 Uhr (Ke) übernimmt Rei"
+     },
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 14:55 Uhr (Ke) übernimmt Rei"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "6c, 4-5. Std.: GEO Keh 1.007 für MU Hei"
+     }
+    ],
+    "Kun": [
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "13:15 Uhr Aufsicht 1./2.E(A) (für Ric)"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "7a, 2-3. Std.: INF Kun 3.012 für INF Die"
+     },
+     {
+      "art": "vertreten",
+      "handeln": false,
+      "label": "Deine Stunde wird vertreten",
+      "text": "10a,10c, 8-9. Std.: --- SPO:m Run fällt aus VKA 2-3 DAZ (Kun) 1.101 selbst. (v)"
+     }
+    ],
+    "Küh": [
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "07:15 Uhr Aufsicht 1./2.E(A) (für Ric)"
+     },
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 14:05 Uhr (EG(N)) übernimmt Pie"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "6a, 4-5. Std.: EN Küh 1.004 statt Do (07.01.) St.6-7; BIO Les fällt aus"
+     }
+    ],
+    "Les": [
+     {
+      "art": "abwesend",
+      "handeln": false,
+      "text": "Du bist als abwesend eingetragen"
+     },
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 12:10 Uhr (Hof 2) übernimmt Zim"
+     },
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 13:15 Uhr (E+EG(A)) übernimmt Suk"
+     },
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 14:05 Uhr (E+EG(A)) übernimmt Suk"
+     },
+     {
+      "art": "faellt_aus",
+      "handeln": false,
+      "label": "Deine Stunde entfällt",
+      "text": "6a, 4-5. Std.: EN Küh 1.004 statt Do (07.01.) St.6-7; BIO Les fällt aus"
+     },
+     {
+      "art": "faellt_aus",
+      "handeln": false,
+      "label": "Deine Stunde entfällt",
+      "text": "7b, 7. Std.: --- BIO Les fällt aus"
+     },
+     {
+      "art": "vertreten",
+      "handeln": false,
+      "label": "Deine Stunde wird vertreten",
+      "text": "9c, 2. Std.: GK Schr 1.002 für CH Les"
+     },
+     {
+      "art": "vertreten",
+      "handeln": false,
+      "label": "Deine Stunde wird vertreten",
+      "text": "9c, 3. Std.: GK Hof 1.002 für CH Les"
+     },
+     {
+      "art": "faellt_aus",
+      "handeln": false,
+      "label": "Deine Stunde entfällt",
+      "text": "9c, 6. Std.: --- BIO Les fällt aus"
+     }
+    ],
+    "MülB": [
+     {
+      "art": "abwesend",
+      "handeln": false,
+      "text": "Du bist als abwesend eingetragen"
+     }
+    ],
+    "Nad": [
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 14:05 Uhr (1./2.E(A)) übernimmt Schr"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "7c, 4-5. Std.: DE Nad 3.104 verlegt von St.6-7; GE Ric fällt aus"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "7c, 6-7. Std.: --- DE Nad verlegt nach St.4-5"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "9b, 2-3. Std.: DE Nad 3.105 verlegt von St.4-5; GK Hof verlegt nach St.4-5"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "9b, 4-5. Std.: GK Hof 1.201 verlegt von St.2-3; DE Nad verlegt nach St.2-3"
+     }
+    ],
+    "Pie": [
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "11:50 Uhr Aufsicht 1./2.E(A) (für Ric)"
+     },
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 11:50 Uhr (1.E(N)) entfällt"
+     },
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "13:15 Uhr Aufsicht EG(N) (für Ste)"
+     },
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "14:05 Uhr Aufsicht EG(N) (für Küh)"
+     }
+    ],
+    "Rei": [
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "14:05 Uhr Aufsicht Ke (für Keh)"
+     },
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "14:55 Uhr Aufsicht Ke (für Keh)"
+     }
+    ],
+    "Reißig": [
+     {
+      "art": "erwaehnt",
+      "handeln": true,
+      "label": "Du bist erwähnt",
+      "text": "7a, 4. Std.: WTH (Hin) 1.K05 selbst. (v), mit Hr.Reißig"
+     }
+    ],
+    "Ric": [
+     {
+      "art": "abwesend",
+      "handeln": false,
+      "text": "Du bist als abwesend eingetragen"
+     },
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 07:15 Uhr (1./2.E(A)) übernimmt Küh"
+     },
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 11:50 Uhr (1./2.E(A)) übernimmt Pie"
+     },
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 13:15 Uhr (1./2.E(A)) übernimmt Kun"
+     },
+     {
+      "art": "faellt_aus",
+      "handeln": false,
+      "label": "Deine Stunde entfällt",
+      "text": "6c, 2-3. Std.: --- GE Ric fällt aus"
+     },
+     {
+      "art": "faellt_aus",
+      "handeln": false,
+      "label": "Deine Stunde entfällt",
+      "text": "7c, 4-5. Std.: DE Nad 3.104 verlegt von St.6-7; GE Ric fällt aus"
+     },
+     {
+      "art": "faellt_aus",
+      "handeln": false,
+      "label": "Deine Stunde entfällt",
+      "text": "8c, 1. Std.: --- GE Ric gehalten am Fr (11.12.) St.5"
+     },
+     {
+      "art": "faellt_aus",
+      "handeln": false,
+      "label": "Deine Stunde entfällt",
+      "text": "9b, 6. Std.: ETH Fis 3.105 statt Mo (14.12.) St.7; GEO Ric gehalten am Mo (14.12.) St.7"
+     }
+    ],
+    "Run": [
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "8a,8b, 6. Std.: SPO:m Run 1.002 Vorher Lernsax Material Judo bearbeiten"
+     },
+     {
+      "art": "faellt_aus",
+      "handeln": false,
+      "label": "Deine Stunde entfällt",
+      "text": "8a,8b, 7. Std.: --- SPO:m Run fällt aus"
+     },
+     {
+      "art": "faellt_aus",
+      "handeln": false,
+      "label": "Deine Stunde entfällt",
+      "text": "10a,10c, 8-9. Std.: --- SPO:m Run fällt aus VKA 2-3 DAZ (Kun) 1.101 selbst. (v)"
+     }
+    ],
+    "Schm": [
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "5a, 5. Std.: MA Schm 3.106 für SPO Ste"
+     },
+     {
+      "art": "vertreten",
+      "handeln": false,
+      "label": "Deine Stunde wird vertreten",
+      "text": "6b, 5. Std.: SPO Ste TH für PH Schm, Ergometerrudern"
+     }
+    ],
+    "Schr": [
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "14:05 Uhr Aufsicht 1./2.E(A) (für Nad)"
+     },
+     {
+      "art": "vertreten",
+      "handeln": false,
+      "label": "Deine Stunde wird vertreten",
+      "text": "6a, 2. Std.: SPO Ste TH für GE Schr, Ergometerrudern"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "9c, 2. Std.: GK Schr 1.002 für CH Les"
+     }
+    ],
+    "Sei": [
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "09:55 Uhr Aufsicht 1./2.E(A) (für Hof)"
+     },
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 09:55 Uhr (1.E(N)) entfällt"
+     }
+    ],
+    "Ste": [
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 13:15 Uhr (EG(N)) übernimmt Pie"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "5a, 4. Std.: SPO Ste TH Ergometerrudern"
+     },
+     {
+      "art": "vertreten",
+      "handeln": false,
+      "label": "Deine Stunde wird vertreten",
+      "text": "5a, 5. Std.: MA Schm 3.106 für SPO Ste"
+     },
+     {
+      "art": "faellt_aus",
+      "handeln": false,
+      "label": "Deine Stunde entfällt",
+      "text": "5b, 6. Std.: --- FÖ Ste fällt aus"
+     },
+     {
+      "art": "faellt_aus",
+      "handeln": false,
+      "label": "Deine Stunde entfällt",
+      "text": "5c, 2. Std.: MA Hof 1.201 verlegt von St.4; SPO Ste fällt aus"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "5c, 3. Std.: SPO Ste TH Ergometerrudern"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "6a, 2. Std.: SPO Ste TH für GE Schr, Ergometerrudern"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "6b, 5. Std.: SPO Ste TH für PH Schm, Ergometerrudern"
+     },
+     {
+      "art": "unterricht",
+      "handeln": true,
+      "label": "Geänderter Unterricht",
+      "text": "6c, 6. Std.: SPO Ste TH für MA Ebe, Ergometerrudern in TH"
+     }
+    ],
+    "Suk": [
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "13:15 Uhr Aufsicht E+EG(A) (für Les)"
+     },
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "14:05 Uhr Aufsicht E+EG(A) (für Les)"
+     }
+    ],
+    "Zim": [
+     {
+      "art": "aufsicht_frei",
+      "handeln": false,
+      "text": "Deine Aufsicht 12:10 Uhr (1./2.E(A)) übernimmt Bur"
+     },
+     {
+      "art": "aufsicht",
+      "handeln": true,
+      "text": "12:10 Uhr Aufsicht Hof 2 (für Les)"
+     }
+    ]
+   },
+   "klassen": {
+    "5a": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Änderung",
+      "text": "4. Std.: SPO Ste TH Ergometerrudern"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Vertretung",
+      "text": "5. Std.: MA Schm 3.106 für SPO Ste"
+     }
+    ],
+    "5b": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Änderung",
+      "text": "1. Std.: SPO Die TH Ergometerrudern"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Entfällt",
+      "text": "6.–7. Std.: MU Hei fällt aus"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Entfällt",
+      "text": "6. Std.: FÖ Ste fällt aus"
+     }
+    ],
+    "5c": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Verlegt",
+      "text": "2. Std.: MA Hof 1.201 verlegt von St.4; SPO Ste fällt aus"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Änderung",
+      "text": "3. Std.: SPO Ste TH Ergometerrudern"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Änderung",
+      "text": "4. Std.: MA Hin 1.001 MA Hof verlegt nach St.2"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Entfällt",
+      "text": "5. Std.: MA Hof fällt aus"
+     }
+    ],
+    "6a": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Vertretung",
+      "text": "2. Std.: SPO Ste TH für GE Schr, Ergometerrudern"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Änderung",
+      "text": "4.–5. Std.: EN Küh 1.004 statt Do (07.01.) St.6-7; BIO Les fällt aus"
+     }
+    ],
+    "6b": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Vertretung",
+      "text": "5. Std.: SPO Ste TH für PH Schm, Ergometerrudern"
+     }
+    ],
+    "6c": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Entfällt",
+      "text": "2.–3. Std.: GE Ric fällt aus"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Vertretung",
+      "text": "4.–5. Std.: GEO Keh 1.007 für MU Hei"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Vertretung",
+      "text": "6. Std.: SPO Ste TH für MA Ebe, Ergometerrudern in TH"
+     }
+    ],
+    "7a": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Vertretung",
+      "text": "2.–3. Std.: INF Kun 3.012 für INF Die"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Selbstständig",
+      "text": "4. Std.: WTH (Hin) 1.K05 selbst. (v), mit Hr.Reißig"
+     }
+    ],
+    "7b": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Entfällt",
+      "text": "2.–3. Std.: MU Hei fällt aus"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Entfällt",
+      "text": "7. Std.: BIO Les fällt aus"
+     }
+    ],
+    "7c": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Verlegt",
+      "text": "4.–5. Std.: DE Nad 3.104 verlegt von St.6-7; GE Ric fällt aus"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Verlegt",
+      "text": "6.–7. Std.: DE Nad verlegt nach St.4-5"
+     }
+    ],
+    "8a": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Änderung",
+      "text": "6. Std.: SPO:m Run 1.002 Vorher Lernsax Material Judo bearbeiten"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Entfällt",
+      "text": "7. Std.: SPO:m Run fällt aus"
+     }
+    ],
+    "8b": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Änderung",
+      "text": "6. Std.: SPO:m Run 1.002 Vorher Lernsax Material Judo bearbeiten"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Entfällt",
+      "text": "7. Std.: SPO:m Run fällt aus"
+     }
+    ],
+    "8c": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Entfällt (vorgeholt)",
+      "text": "1. Std.: GE Ric gehalten am Fr (11.12.) St.5"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Entfällt (vorgeholt)",
+      "text": "2.–3. Std.: DE Fis gehalten am Fr (18.12.) St.4-5"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Selbstständig",
+      "text": "4.–5. Std.: INF (Die) 3.012 selbst. (v), mit Hr.Franck"
+     }
+    ],
+    "9b": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Verlegt",
+      "text": "2.–3. Std.: DE Nad 3.105 verlegt von St.4-5; GK Hof verlegt nach St.4-5"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Verlegt",
+      "text": "4.–5. Std.: GK Hof 1.201 verlegt von St.2-3; DE Nad verlegt nach St.2-3"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Änderung",
+      "text": "6. Std.: ETH Fis 3.105 statt Mo (14.12.) St.7; GEO Ric gehalten am Mo (14.12.) St.7"
+     }
+    ],
+    "9c": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Vertretung",
+      "text": "2. Std.: GK Schr 1.002 für CH Les"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Vertretung",
+      "text": "3. Std.: GK Hof 1.002 für CH Les"
+     },
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Entfällt",
+      "text": "6. Std.: BIO Les fällt aus"
+     }
+    ],
+    "10a": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Entfällt",
+      "text": "8.–9. Std.: SPO:m Run fällt aus VKA 2-3 DAZ (Kun) 1.101 selbst. (v)"
+     }
+    ],
+    "10c": [
+     {
+      "art": "stunde",
+      "handeln": true,
+      "label": "Entfällt",
+      "text": "8.–9. Std.: SPO:m Run fällt aus VKA 2-3 DAZ (Kun) 1.101 selbst. (v)"
      }
     ]
    }
